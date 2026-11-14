@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below and credit the original source."
+title: "France Public Procurement Contracts DECP 2025-2026"
+type: dataset
+authors:
+  - family-names: "Bousquet"
+    given-names: "Henri"
+abstract: "Search French public procurement contracts notified in 2025-2026 (DECP essential data): buyer, supplier company, object, amount, CPV code, procedure, nature, notification date, duration and number of offers. Suppliers are legal entities only. Embedded data, pay per record."
+url: "https://apify.com/phonic_lily/france-public-contracts-decp-2025-2026"
+repository-code: "https://github.com/adminglobalcostdata/france-public-contracts-decp-2025-2026"
+date-released: 2026-11-14
+keywords:
+  - open-data
+  - dataset
+  - json
+  - jsonl
+  - apify
+  - apify-actor
+  - data-api
+  - france

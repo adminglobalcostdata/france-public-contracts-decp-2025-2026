@@ -1,0 +1,129 @@
+{
+ "columns": [
+  {
+   "name": "contract_key",
+   "type": "string",
+   "description": "Contract uid + supplier SIRET."
+  },
+  {
+   "name": "contract_uid",
+   "type": "string",
+   "description": "DECP contract uid (shared by co-contractors)."
+  },
+  {
+   "name": "notification_date",
+   "type": "string",
+   "description": "Notification date (ISO), null if invalid."
+  },
+  {
+   "name": "notification_year",
+   "type": "number",
+   "description": "Year."
+  },
+  {
+   "name": "supplier_siren",
+   "type": "string",
+   "description": "Supplier SIREN."
+  },
+  {
+   "name": "supplier_siret",
+   "type": "string",
+   "description": "Supplier SIRET."
+  },
+  {
+   "name": "supplier_name",
+   "type": "string",
+   "description": "Supplier legal name."
+  },
+  {
+   "name": "supplier_size",
+   "type": "string",
+   "description": "PME / ETI / GE, null if unknown."
+  },
+  {
+   "name": "supplier_city",
+   "type": "string",
+   "description": "Supplier city."
+  },
+  {
+   "name": "supplier_department",
+   "type": "string",
+   "description": "Supplier department name."
+  },
+  {
+   "name": "buyer_siret",
+   "type": "string",
+   "description": "Buyer SIRET."
+  },
+  {
+   "name": "buyer_name",
+   "type": "string",
+   "description": "Buyer name."
+  },
+  {
+   "name": "buyer_city",
+   "type": "string",
+   "description": "Buyer city."
+  },
+  {
+   "name": "buyer_department",
+   "type": "string",
+   "description": "Buyer department name."
+  },
+  {
+   "name": "buyer_region",
+   "type": "string",
+   "description": "Buyer region."
+  },
+  {
+   "name": "object",
+   "type": "string",
+   "description": "Contract object (first 500 chars)."
+  },
+  {
+   "name": "amount_eur",
+   "type": "number",
+   "description": "Declared amount EUR, null if absent."
+  },
+  {
+   "name": "amount_normalised_eur",
+   "type": "number",
+   "description": "Source-normalised amount EUR, null if absent."
+  },
+  {
+   "name": "amount_flag",
+   "type": "string",
+   "description": "suspect / aberrant / null."
+  },
+  {
+   "name": "cpv_code",
+   "type": "string",
+   "description": "CPV code."
+  },
+  {
+   "name": "procedure",
+   "type": "string",
+   "description": "Procedure."
+  },
+  {
+   "name": "nature",
+   "type": "string",
+   "description": "Nature."
+  },
+  {
+   "name": "duration_months",
+   "type": "number",
+   "description": "Duration in months."
+  },
+  {
+   "name": "offers_received",
+   "type": "number",
+   "description": "Offers received, null if not declared."
+  },
+  {
+   "name": "innovative",
+   "type": "boolean",
+   "description": "Innovative contract flag."
+  }
+ ]
+}
